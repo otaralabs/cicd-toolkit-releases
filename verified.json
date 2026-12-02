@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "version": "0.115.4",
+  "sha": "e2e-local",
+  "verified_at": "2026-12-02T00:00:00Z",
+  "imagenes": {
+    "cicd-toolkit": "sha256:03e932c4ee723d147dea6f7b961ca5cb1d5865d16a66cbd8dc46fb43fc9de8b4",
+    "cicd-toolkit-podman": "sha256:7de7b78cc88f35c72c56a7c642b17ee9b8012dd0384885fb5b21345207a2e547",
+    "cicd-toolkit-iac": "sha256:8b0ef7d2de3a664d1f29c24ca2448ce2b779f570a94918480973b7c877ec3f84",
+    "cicd-toolkit-python312": "sha256:15bacf7049c4671e8d72a32232128bdb97c300985b83742a464addd481455644",
+    "cicd-toolkit-node20": "sha256:299e739214185a149999e7bd57d81c42d59badc258dac88ed14c1c82e43a42a7",
+    "cicd-toolkit-node22": "sha256:8100b9d25b27f5d9ffa86cfb31fbcce5a9212e109f23eac5cb155d16bf288751",
+    "cicd-toolkit-node24": "sha256:901fe0648982f87ec5368db33cc4419e631feb2f01df83a6ec562038a97c6a77",
+    "cicd-toolkit-node22-trixie": "sha256:1b5ca7d645a87d117a32ba50a46bff70d3918e9f6657b8f42ab6142a095407a6",
+    "cicd-toolkit-playwright": "sha256:10a761e6f870bf0eb4f1c191e4aea68c5b40ab2aa8d87f8b7c2ab7ab166baa88",
+    "cicd-toolkit-zap": "sha256:537fd503e47ec6265a53b5edb7b098df43ba1808ac8f81505a5584ed4774d9e3",
+    "cicd-toolkit-mobsf": "sha256:b2ebbaf2670fec1ac50be90203a36984746ac8c8ae96c23dabdb2ad346f74a4e",
+    "cicd-runtime-node22": "sha256:87e6a481ef3421c29bbe746e8adb4c4c9dc8b71f84db994ac3697c4965e205c7",
+    "cicd-runtime-node20": "sha256:3995dc7faed9d421237c98e695b0d731be4ab6f848174e24d91e54abb7326694",
+    "cicd-runtime-python312": "sha256:a57b145039093a6736e493e913566a2b7f782d08b6e354980e859089e4221f79",
+    "cicd-runtime-ruby": "sha256:918a3ca2702df3ba817ba3fde07422b1599d9dd6de4f8c7229aa25018a98b904",
+    "cicd-runtime-nginx": "sha256:56ceb8ed76b28fdd4fe9bec68671638b814eb1cc85983a77e68b782d6e49bd37",
+    "cicd-build-node22": "sha256:fc2fbbda35599bd11694cc809e88104cff8ef1eb9f6167446bbda36fc4bc8339",
+    "cicd-build-node20": "sha256:74641298dab32a9ecfa061ccfae3e47262df0e46183c113a3ccbd96445ca7666",
+    "cicd-build-python312": "sha256:da68e39ddd0e16ab5ca3268539478b8edfc1675efbec8b6f4ff3e51b545ee7f6",
+    "cicd-build-ruby": "sha256:bc76594070c771275b9575d4eb29ecd1c4e38e1158a1b2f9c2607f5b9a8f92a2"
+  }
+}
